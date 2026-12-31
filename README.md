@@ -6,7 +6,8 @@
 Dataset:
 المصدر UCI Machine Learning Repository
 اسم مجموعة البيانات Student performance Dataset
-الرابط 
+الرابط http://archive.ics.uci.edu/dataset/320/student+performance
+الترخيص (CC BY 4.0)
 اسم الملف المستخدم student-por.csv
 تتكون من عدد 33 عمود و649 صف (649,33) 
 
